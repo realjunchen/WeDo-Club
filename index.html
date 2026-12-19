@@ -1,66 +1,303 @@
-<!doctype html><html lang="zh-Hant"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>WeDo Challenges | 唯獨精英挑戰</title><meta name="description" content="透過自我挑戰與鍛鍊，讓自己的身心靈保持在最佳狀態。跟 Jun 一起從 30 天挑戰開始，練習體態管理、個人成長與個人品牌經營。">
-<meta name="theme-color" content="#0c1511">
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>WeDo Challenges｜唯獨精英挑戰</title>
+<meta name="description" content="學了很多，卻一直沒開始？給自己一個承諾，和一群願意行動的人一起完成挑戰。行動，是關鍵 1%。">
+<meta name="theme-color" content="#013618">
 <meta property="og:title" content="WeDo Challenges｜唯獨精英挑戰">
-<meta property="og:description" content="透過自我挑戰與鍛鍊，讓自己的身心靈保持在最佳狀態。跟 Jun 一起從 30 天挑戰開始，練習體態管理、個人成長與個人品牌經營。">
-<link rel="icon" href="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%20-598%201520%201520%22%20fill%3D%22%23faf5e9%22%3E%3Crect%20y%3D%22-598%22%20width%3D%221520%22%20height%3D%221520%22%20fill%3D%22%230c1511%22%2F%3E%3Cpath%20d%3D%22M38%201H194L150%20195%20312%201H434L424%20185%20552%201H993Q1080%201%201045%20112Q1096%201%201165%201H1497L1418%20122%201384%2090H1197Q1176%2090%201169%20110L1133%20205Q1124%20226%201149%20226H1425L1362%20324H1051Q966%20324%201006%20207Q964%20324%20875%20324H525L636%20108H754L701%20226H852Q869%20226%20878%20206L917%20110Q925%2090%20903%2090H633L460%20324H292L301%20151%20179%20324H1Z%22%2F%3E%3Ccircle%20cx%3D%221470%22%20cy%3D%22275%22%20r%3D%2249%22%20fill%3D%22%23ffd200%22%2F%3E%3C%2Fsvg%3E">
-<link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Archivo:ital,wght@0,800;1,900&family=Noto+Sans+TC:wght@400;700;900&display=swap" rel="stylesheet">
+<meta property="og:description" content="學了很多，卻一直沒開始？給自己一個承諾，和一群願意行動的人一起完成挑戰。行動，是關鍵 1%。">
+<meta property="og:image" content="./assets/wedo-share-20261207.jpg">
+<link rel="icon" href="./assets/wdc-icon.png">
+<link rel="apple-touch-icon" href="./assets/wdc-icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Archivo:ital,wght@0,800;0,900;1,900&family=Noto+Sans+TC:wght@400;700;900&display=swap" rel="stylesheet">
 <style>
-*{box-sizing:border-box}body{margin:0;background:#faf5e9;color:#0c1511;font:17px/1.8 "Noto Sans TC","PingFang TC",Arial,sans-serif}header,footer{background:#0c1511;color:#faf5e9}nav,section,footer div{width:min(88%,1120px);margin:auto;padding:78px 0}nav,footer div{display:flex;align-items:center;justify-content:space-between;padding:24px 0}svg{width:126px;vertical-align:middle}a{color:inherit;font-weight:bold;text-underline-offset:6px}nav a{text-decoration:none}nav a+a{margin-left:24px}main,#jun{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);align-items:center}main{width:min(88%,1120px);margin:auto;gap:2%}main section{width:100%;padding:68px 0}h1,h2,h3{line-height:1.24;margin:22px 0;letter-spacing:-.04em}h1{font-size:clamp(40px,5vw,68px)}h2{font-size:clamp(30px,4vw,52px)}h3{font-size:26px}p{max-width:29em}small{font-weight:bold;letter-spacing:.08em}header small{color:#ffd200}.go{display:inline-block;background:#ffd200;color:#0c1511;padding:13px 26px;margin:15px 0;text-decoration:none;border-radius:40px}.brand{display:block;width:100%;height:auto;object-fit:contain;max-height:none;margin:0}
-.art{display:block}
-.art .brand{width:132%;max-width:none;flex:none}
-h1 em{font-style:normal;color:#ffd200}
-#start>p,aside p{max-width:42em}
-footer .brand{width:240px}
-footer div{justify-content:space-between}
-nav a:focus-visible,.go:focus-visible{outline:3px solid currentColor;outline-offset:4px}
-.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:32px}article,details{border-top:1px solid;padding:20px 0}article small{color:#4f5b53}img{width:90%;max-height:540px;object-fit:cover;object-position:center 25%}#jun{border-top:1px solid}summary{font-weight:bold;cursor:pointer}details p{max-width:45em}aside{background:#0c1511;color:#faf5e9}aside small{color:#ffd200}footer div{flex-wrap:wrap;gap:16px}
-@media(max-width:800px){main,#jun,.grid{grid-template-columns:1fr}main section,section{padding:44px 0}.art{grid-row:1;max-height:215px}.art .brand{width:min(115%,500px)}main{gap:0}main section{padding:0 0 42px}nav{padding:15px 0}footer div{justify-content:center}footer .brand{margin:auto}nav svg{width:83px}nav{font-size:14px}nav a+a{margin-left:12px}img{width:100%;margin-bottom:28px}.grid{gap:0}h1{font-size:clamp(33px,10vw,56px)}nav a+a{margin-left:9px}nav svg{width:17vw;max-width:86px}nav{font-size:clamp(12px,3.5vw,15px)}}
-
-/* brand guide v1.0 */
-.top{position:sticky;top:0;z-index:10;background:#0c1511;color:#faf5e9;border-bottom:1px solid #24332b}
-.top nav{padding:0;height:64px}
+:root{--forest:#013618;--deep:#01280f;--card:#0a4425;--line:#1d5a38;--cream:#faf5e9;--muted:#b9c9bd;--signal:#ffd200}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--forest);color:var(--cream);font:17px/1.85 "Noto Sans TC","PingFang TC",Arial,sans-serif;-webkit-font-smoothing:antialiased}
+a{color:inherit}
+.wrap{width:min(88%,1080px);margin:auto}
+section{padding:104px 0}
+.deep{background:var(--deep)}
+.dot::after{content:".";color:var(--signal)}
+.dotc::after{content:"。";color:var(--signal)}
+.eyebrow{font-family:Archivo,sans-serif;font-style:italic;font-weight:900;font-size:14px;letter-spacing:.12em;color:var(--signal);text-transform:uppercase;margin:0 0 20px}
+h1,h2,h3{margin:0;font-weight:900;letter-spacing:-.03em;line-height:1.2}
+h1{font-size:clamp(40px,6.4vw,76px)}
+h2{font-size:clamp(30px,4.4vw,52px);margin-bottom:28px}
+h3{font-size:22px}
+p{margin:0 0 18px;max-width:34em;color:#e9efe9}
+.lead{font-size:clamp(18px,2vw,21px);color:var(--cream)}
+em{font-style:normal;color:var(--signal)}
+.go{display:inline-block;background:var(--signal);color:var(--forest);font-weight:900;text-decoration:none;padding:14px 28px;border-radius:999px;margin-top:12px;transition:transform .15s}
+.go:hover{transform:translateY(-2px)}
+.go:focus-visible,.top a:focus-visible{outline:3px solid var(--signal);outline-offset:4px}
+.top{position:sticky;top:0;z-index:10;background:rgba(1,54,24,.94);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+.top .wrap{height:64px;display:flex;align-items:center;justify-content:space-between}
 .home{display:flex;align-items:center;gap:12px;text-decoration:none}
-.logo{width:auto;height:28px;display:block}
+.home img{height:28px;width:auto;display:block}
 .home span{font-family:Archivo,sans-serif;font-weight:800;font-size:14px;letter-spacing:.02em}
-.links{display:flex;align-items:center}.links a{font-size:14px;color:#a9b3aa;font-weight:700}.links a:hover{color:#faf5e9}
-.links .go{margin:0 0 0 24px;padding:8px 18px;color:#0c1511}.links .go:hover{color:#0c1511}
-h1,h2{font-weight:900}
-.eyebrow{font-family:Archivo,sans-serif;font-style:italic;font-weight:900;letter-spacing:.06em;color:#ffd200;font-size:15px}
-.pillars{list-style:none;margin:0;padding:0;border-top:1px solid #24332b}
-.pillars li{display:flex;justify-content:space-between;align-items:baseline;gap:16px;padding:14px 0;border-bottom:1px solid #24332b}
-.pillars b{font-family:Archivo,sans-serif;font-style:italic;font-weight:900;font-size:clamp(22px,2.6vw,32px);letter-spacing:.01em}
-.pillars span{color:#a9b3aa;font-size:14px;text-align:right}
-.pillars li:last-child b::after{content:".";color:#ffd200}
-footer .logo{height:28px}
-@media(max-width:800px){.top nav{height:56px}.logo{height:24px}.home span{display:none}.links a:not(.go){display:none}.links .go{margin:0;font-size:13px;padding:7px 14px}.art{grid-row:auto;max-height:none}main section{padding:48px 0 32px}}
+.links{display:flex;align-items:center;gap:26px}
+.links a{font-size:14px;font-weight:700;color:var(--muted);text-decoration:none}
+.links a:hover{color:var(--cream)}
+.links .go{margin:0;padding:8px 18px;color:var(--forest);font-size:14px}
+.hero{padding:120px 0 112px}
+.hero h1{margin:6px 0 28px}
+.trap{display:grid;grid-template-columns:1fr 1fr;gap:64px;align-items:start}
+.loop{list-style:none;margin:0;padding:0;border-top:1px solid var(--line)}
+.loop li{display:flex;gap:18px;align-items:baseline;padding:18px 0;border-bottom:1px solid var(--line);font-size:19px;font-weight:700}
+.loop small{font-family:Archivo,sans-serif;font-style:italic;font-weight:900;color:var(--muted);font-size:14px;min-width:28px}
+.loop li.stop{color:var(--signal)}
+.story>div{max-width:760px}
+.avatar{display:flex;align-items:center;gap:18px;margin-bottom:28px}
+.avatar img{width:96px;height:96px;border-radius:50%;object-fit:cover;object-position:center 22%;border:3px solid var(--signal);display:block;flex:none}
+.avatar .eyebrow{margin:0}
+.quote{font-size:clamp(22px,2.6vw,30px);font-weight:900;line-height:1.45;margin:28px 0;color:var(--cream)}
+.big{font-family:Archivo,"Noto Sans TC",sans-serif;font-style:italic;font-weight:900;font-size:clamp(64px,13vw,168px);line-height:.9;letter-spacing:-.04em;margin:0 0 32px;color:var(--cream)}
+.chain{display:grid;grid-template-columns:repeat(4,1fr);margin-top:48px;border-top:1px solid var(--line)}
+.chain div{padding:22px 18px 0 0}
+.chain b{display:block;font-size:24px;font-weight:900}
+.chain span{font-size:15px;color:var(--muted)}
+.steps{display:grid;grid-template-columns:repeat(4,1fr);gap:20px;margin-top:40px}
+.step{background:var(--card);border-radius:16px;padding:28px 24px}
+.step small{font-family:Archivo,sans-serif;font-style:italic;font-weight:900;color:var(--signal);font-size:15px}
+.step h3{margin:10px 0}
+.step p{font-size:15px;margin:0;color:var(--muted)}
+.pillars{list-style:none;margin:40px 0 0;padding:0;border-top:1px solid var(--line)}
+.pillars li{display:grid;grid-template-columns:300px 1fr;gap:24px;align-items:baseline;padding:24px 0;border-bottom:1px solid var(--line)}
+.pillars b{font-family:Archivo,sans-serif;font-style:italic;font-weight:900;font-size:clamp(28px,3.6vw,44px);letter-spacing:-.01em;line-height:1}
+.pillars b::after{content:".";color:var(--signal)}
+.pillars p{margin:0;color:var(--muted);font-size:16px}
+.pillars p strong{color:var(--cream);display:block;font-size:18px}
+.join{text-align:center}
+.join p{margin-left:auto;margin-right:auto}
+.join h2{margin-bottom:24px}
+.note{font-size:14px;color:var(--muted);max-width:40em;margin:40px auto 0}
+details{border-top:1px solid var(--line);padding:20px 0}
+details:last-of-type{border-bottom:1px solid var(--line)}
+summary{font-weight:700;cursor:pointer;font-size:18px}
+details p{margin:12px 0 0;color:var(--muted)}
+footer{background:var(--deep);padding:40px 0;border-top:1px solid var(--line)}
+footer .wrap{display:flex;align-items:center;justify-content:space-between;gap:16px;flex-wrap:wrap}
+footer small{color:var(--muted)}
+@media(max-width:860px){
+section{padding:72px 0}.hero{padding:80px 0 72px}
+.trap{grid-template-columns:1fr;gap:40px}.avatar img{width:80px;height:80px}
+.steps,.chain{grid-template-columns:1fr 1fr}
+.chain div{padding-bottom:18px}
+.pillars li{grid-template-columns:1fr;gap:8px}
+.top .wrap{height:56px}.home img{height:24px}
+.home span,.links a:not(.go){display:none}
+.links .go{font-size:13px;padding:7px 14px}
+footer .wrap{justify-content:center;text-align:center}
+}
+@media(max-width:520px){.steps{grid-template-columns:1fr}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.go{transition:none}}
+
+.rot{display:flex;align-items:baseline;gap:.28em;font-family:Archivo,sans-serif;font-weight:900;font-size:clamp(30px,4.6vw,54px);line-height:1.15;letter-spacing:-.02em;margin:0 0 36px}
+.rot .win{display:inline-block;height:1.15em;overflow:hidden}
+.rot ul{list-style:none;margin:0;padding:0;animation:rot 10s cubic-bezier(.7,0,.3,1) infinite}
+.rot li{height:1.15em}
+.rot li::after{content:".";color:var(--signal)}
+@keyframes rot{0%,20%{transform:translateY(0)}25%,45%{transform:translateY(-1.15em)}50%,70%{transform:translateY(-2.3em)}75%,95%{transform:translateY(-3.45em)}100%{transform:translateY(-4.6em)}}
+.pil3{display:grid;grid-template-columns:repeat(3,1fr);gap:20px;margin-top:40px}
+.pil3 article{background:var(--card);border-radius:16px;padding:32px 28px}
+.pil3 b{display:block;font-family:Archivo,sans-serif;font-weight:900;font-size:clamp(24px,2.5vw,30px);line-height:1.05;white-space:nowrap;letter-spacing:-.02em}
+.pil3 b::after{content:".";color:var(--signal)}
+.pil3 strong{display:block;margin:14px 0 12px;font-size:18px}
+.pil3 ul{margin:0;padding:0;list-style:none}
+.pil3 li{color:var(--muted);font-size:15px;padding:6px 0;border-top:1px solid var(--line)}
+.steps6{grid-template-columns:repeat(3,1fr)}
+@media(max-width:860px){.pil3{grid-template-columns:1fr}.steps6{grid-template-columns:1fr 1fr}}
+@media(prefers-reduced-motion:reduce){.rot ul{animation:none}}
+
+.tag3{display:flex;flex-wrap:nowrap;white-space:nowrap;gap:clamp(10px,2vw,22px);margin:-24px 0 40px;font-family:Archivo,sans-serif;font-weight:900;font-size:clamp(10px,2.9vw,16px);letter-spacing:.06em;color:var(--muted)}
+.tag3 span::after{content:".";color:var(--signal)}
+footer .tag3{margin:0;font-size:12px}
+.why{display:grid;grid-template-columns:1fr 1fr;gap:64px;align-items:start}
+.flow{list-style:none;margin:0;padding:0}
+.flow li{background:var(--card);border-radius:16px;padding:22px 24px;margin-bottom:14px}
+.flow li b{display:block;font-size:20px}
+.flow li b{display:flex;align-items:center}.flow li .badge{color:var(--forest);font-size:12px}
+.flow li span{font-size:15px;color:var(--muted)}
+.flow li.now{outline:2px solid var(--signal)}
+.badge{display:inline-block;font-size:12px;font-weight:900;color:var(--forest);background:var(--signal);border-radius:999px;padding:2px 10px;margin-left:10px;vertical-align:middle}
+@media(max-width:860px){.why{grid-template-columns:1fr;gap:32px}}
+
+/* bright sections */
+.cream{background:var(--cream);color:var(--forest)}
+.cream p,.cream .lead{color:#22382a}
+.cream .eyebrow{color:var(--forest)}
+.cream .dot::after,.cream .dotc::after,.cream em{color:#f0b400}
+.cream .loop,.cream .loop li,.cream details{border-color:#ddd5bf}
+.cream .loop small,.cream .step p,.cream details p,.cream .flow li span{color:#4f5b53}
+.cream .loop li.stop{color:var(--forest);background:var(--signal);padding-left:12px;border-radius:8px}
+.cream .step,.cream .flow li{background:#fff;box-shadow:0 1px 0 #ddd5bf}
+.cream .step small{color:var(--forest)}
+.cream .flow li.now{outline-color:var(--forest)}
+.cream .go{background:var(--forest);color:var(--cream)}
+.yellow{background:var(--signal);color:var(--forest)}
+.yellow p,.yellow .lead,.yellow .big{color:var(--forest)}
+.yellow .eyebrow{color:var(--forest)}
+.yellow .dot::after,.yellow .dotc::after,.yellow .big span{color:var(--forest)!important}
+.yellow .chain{border-color:rgba(1,54,24,.3)}
+.yellow .chain span{color:#2c4a36}
+.cream .step{background:var(--signal);box-shadow:none}
+.cream .step h3,.cream .step small{color:var(--forest)}
+.cream .step p{color:#2c4a36}
+.cream .step .dot::after{color:var(--forest)}
+h1,h2,h3,p,li{text-wrap:pretty}
 </style>
-<div class="top" id="home"><nav><a class="home" href="#home"><svg class="logo" role="img" aria-label="WDC" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1520 325" fill="#faf5e9"><path d="M38 1H194L150 195 312 1H434L424 185 552 1H993Q1080 1 1045 112Q1096 1 1165 1H1497L1418 122 1384 90H1197Q1176 90 1169 110L1133 205Q1124 226 1149 226H1425L1362 324H1051Q966 324 1006 207Q964 324 875 324H525L636 108H754L701 226H852Q869 226 878 206L917 110Q925 90 903 90H633L460 324H292L301 151 179 324H1Z"/><circle cx="1470" cy="275" r="49" fill="#ffd200"/></svg><span>WeDo Challenges</span></a><div class="links"><a href="#start">三大挑戰</a><a href="#jun">認識 Jun</a><a href="#member">如何加入</a><a class="go" href="https://www.skool.com/elite-cirle-2475/about">免費加入</a></div></nav></div>
-<header><main>
-<section><small class="eyebrow">WE DO CHALLENGES.</small>
-<h1>成為願意行動的<br>關鍵 <em>1%。</em></h1>
-<p>透過自我挑戰與鍛鍊，讓自己的身、心、靈維持在最佳狀態。</p>
-<p>從改變體態、培養習慣、學習新能力，到建立個人品牌與經營自己的事業。給自己 30 天，和一群願意行動的人一起完成挑戰。</p>
-<a class="go" href="https://www.skool.com/elite-cirle-2475/about">免費加入 30 天挑戰 ↗</a></section>
-<div class="art"><ul class="pillars" aria-label="挑戰主題">
-<li><b>BODY</b><span>體態 健康 紀律</span></li>
-<li><b>MIND</b><span>習慣 專注 執行力</span></li>
-<li><b>CREATOR</b><span>表達 創作 影響力</span></li>
-<li><b>BUSINESS</b><span>服務 溝通 經營能力</span></li>
-<li><b>LIFESTYLE</b><span>跑步 單車 戶外</span></li>
-</ul></div></main></header>
-<section id="start">
-<small>CHOOSE YOUR CHALLENGE</small>
-<h2>這 30 天，挑一件事練。</h2>
-<p>把「有空再做」換成一個具體的目標和期限。每天留下一筆紀錄，30 天後回頭看，你就知道自己行不行。</p>
-<div class="grid">
-<article><small>01 / BODY</small><h3>體態管理</h3>30 天內，每週至少運動三次，每天記下吃了什麼。第 30 天拿出第 1 天的照片和紀錄對照。想要飲食有人帶著規劃，優惠會員另有 21 天體態管理。</article>
-<article><small>02 / CREATOR</small><h3>個人品牌</h3>每天用手機拍一段生活片段，每週剪一支短片發出去。30 天後，你會有 4 支作品和一個開始成形的帳號。不露臉也能開始。</article>
-<article><small>03 / GROWTH</small><h3>個人成長</h3>連續 30 天，睡前把手機放遠，讀十分鐘書。每週挑一個想法實際用一次，週末跟夥伴聊聊做過之後的發現。</article>
+</head>
+<body>
+
+<div class="top"><div class="wrap">
+<a class="home" href="#top"><img src="./assets/wdc-round-cream.png" alt="WDC" width="450" height="195"><span>WeDo Challenges</span></a>
+<nav class="links"><a href="#story">Jun 的故事</a><a href="#how">怎麼挑戰</a><a href="#challenges">挑戰主題</a><a class="go" href="https://www.skool.com/elite-cirle-2475/about">加入挑戰</a></nav>
+</div></div>
+
+<header class="hero" id="top"><div class="wrap">
+<div class="rot" aria-label="WeDo Challenges">WeDo<span class="win" aria-hidden="true"><ul><li>Challenges</li><li>Runs</li><li>Fitness</li><li>Transformations</li><li>Challenges</li></ul></span></div>
+<p class="tag3"><span>LOOK STUNNING</span><span>FEEL AMAZING</span><span>BUILD WEALTH</span></p>
+<h1>學了很多<br>卻一直沒開始<em>？</em></h1>
+<p class="lead">每天很忙 收藏一堆方法 覺得自己學到很多<br>結果是 生活還是停在原地</p>
+<p class="lead">這裡不教你更多方法 這裡陪你真的去做</p>
+<a class="go" href="https://www.skool.com/elite-cirle-2475/about">加入唯獨精英社群 ↗</a>
+</div></header>
+
+<section class="cream"><div class="wrap trap">
+<div>
+<p class="eyebrow">The Trap</p>
+<h2>毀掉一個人最快的方式<span class="dotc"></span></h2>
+<p>不是懶惰 是一直在準備</p>
+<p>不斷學習 不斷找方法 不斷覺得還沒準備好 每一步都讓你感覺在前進 其實一直在原地繞圈</p>
+<p>我以前就是這樣</p>
 </div>
-</section>
-<section id="jun"><img src="./jun.jpg" alt="Jun Chen"><div><small>REALJUNCHEN</small><h2>我是 Jun，44 歲。<br>我也在挑戰自己。</h2><p>我要顧小孩、訓練，也在經營自己的事業。很多時候，我能拍的就是出門前做早餐、去健身房，或坐下來剪片的那幾秒。</p><p>我用手機把這些片段留下來，分享自己怎麼安排、哪裡卡住、後來怎麼調整。慢慢地，有人開始問我怎麼做。這些對話讓我有機會了解對方需要什麼，也讓我把喜歡的生活和服務顧客這份事業連在一起。</p><a href="https://www.instagram.com/realjunchen/">看我的日常 @realjunchen ↗</a></div></section>
-<aside><section><small>THE FIRST 1%</small>
-<h2>從想跑步，到真的穿上跑鞋出門。</h2>
-<p>對我來說，這一步就是關鍵 1%。我也會把自己正在做的挑戰、碰到的困難和調整過程留在社群裡。你可以用 30 天挑戰卡記錄自己的進度，卡住時，帶著紀錄回來跟大家一起想辦法。</p>
-<a class="go" href="https://www.skool.com/elite-cirle-2475/about">和 Jun 一起挑戰 ↗</a></section></aside>
-<section id="member"><h2>三種參與方式</h2><div class="grid"><article id="daily"><small>01 / 免費會員</small><h3>先從日常開始</h3>使用 30 天挑戰卡、食譜、健康生活入門和品牌指南，分享進度、交流做法。免費參加不需要購買產品、招募夥伴或出資開店。</article><article><small>02 / 賀寶芙優惠會員</small><h3>21 天體態管理</h3>用 Nutrition Flow 規劃飲食，給自己三週的具體目標。例如每天記錄一餐、每週安排三次運動，和夥伴一起檢視進度、調整下一週的安排。</article><article id="partner"><small>03 / 賀寶芙獨立直銷商</small><h3>從分享經驗到服務客戶</h3>加入 Jun 團隊的夥伴可學習前述內容，以及精英夥伴、複製系統、創作者起點。包含 AI 紙片人、剪輯、個人品牌與顧客服務。指定創作教學不另收教學費。</article></div><a href="https://www.instagram.com/realjunchen/">向 Jun 確認資格、費用與參與方式 ↗</a></section><section><h2>加入前常見問題</h2><details><summary>我只想改善生活，也可以加入嗎？</summary><p>可以。先使用免費入門內容，從自己的生活開始。是否參與優惠會員或了解經營，由你依需求決定。</p></details><details><summary>免費加入，就能使用所有模組嗎？</summary><p>免費區提供入門內容。Nutrition Flow、21 天體態挑戰 屬於優惠會員內容；夥伴與創作者模組另有開通資格，加入前可以先向 Jun 確認。</p></details><details><summary>沒有拍片或社群經營經驗，也適合嗎？</summary><p>可以先看免費起步導覽，從記錄自己的生活開始。創作者與夥伴教學屬於進階模組，依身分與資格開通；免費加入不等於開通全部教學。</p></details><details><summary>我使用其他品牌的補給品，也可以參與嗎？</summary><p>可以。你可以使用自己選擇的產品，一起交流營養、飲食與日常習慣。若想參與優惠會員或 21 天體態挑戰，再向 Jun 確認各項參加與開通條件。</p></details><details><summary>你是以什麼身分經營？</summary><p>我是 Jun，也是賀寶芙獨立直銷商。透過我購買產品，我可能獲得報酬。這個社群從個人實踐、日常習慣與服務出發；想了解產品或合作，可以先私訊詢問具體內容。</p></details><details><summary>申請加入時會問什麼？</summary><p>會詢問你目前是否為賀寶芙會員等資料，方便確認適合的參與方式與會員路徑。請依實際情況填寫，再依社群流程加入。</p></details></section><footer><div><a class="home" href="#home"><svg aria-hidden="true" class="logo" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1520 325" fill="#faf5e9"><path d="M38 1H194L150 195 312 1H434L424 185 552 1H993Q1080 1 1045 112Q1096 1 1165 1H1497L1418 122 1384 90H1197Q1176 90 1169 110L1133 205Q1124 226 1149 226H1425L1362 324H1051Q966 324 1006 207Q964 324 875 324H525L636 108H754L701 226H852Q869 226 878 206L917 110Q925 90 903 90H633L460 324H292L301 151 179 324H1Z"/><circle cx="1470" cy="275" r="49" fill="#ffd200"/></svg><span>WeDo Challenges</span></a><a class="go" href="https://www.skool.com/elite-cirle-2475/about">免費加入 30 天挑戰 ↗</a></div><div style="padding:0 0 24px;justify-content:center"><small style="color:#a9b3aa;font-weight:400">Challenge Yourself. Grow Together.</small></div></footer></html>
+<ul class="loop">
+<li><small>01</small>再上一堂課</li>
+<li><small>02</small>再找一個方法</li>
+<li><small>03</small>再收藏一篇文章</li>
+<li><small>04</small>覺得自己好忙</li>
+<li class="stop"><small>05</small>然後 什麼都沒做</li>
+</ul>
+</div></section>
+
+<section id="story"><div class="wrap story">
+<div>
+<div class="avatar"><img src="./jun.jpg" alt="Jun Chen" loading="lazy"><p class="eyebrow">The First Challenger</p></div>
+<h2>我是 Jun<br>44 歲<span class="dotc"></span></h2>
+<p>這個年紀 時間是我最貴的東西</p>
+<p>我也有過最低潮的那段日子 學了很多 找了很多答案 真正該動的時候 卻停在原地</p>
+<p>後來一場突破訓練 讓我的心態整個翻過來 我開始用一個又一個挑戰 把自己從谷底拉起來 從跑步 到訓練 到經營自己的事業</p>
+<p class="quote">這一路上 陪你最久的 只有你自己<br>所以你要很清楚 你要的是什麼</p>
+<p>挑戰 就是認識自己最快的方法</p>
+<a href="https://www.instagram.com/realjunchen/">看我現在的挑戰 @realjunchen ↗</a>
+</div>
+</div></section>
+
+<section class="yellow"><div class="wrap">
+<p class="eyebrow">Be The 1%.</p>
+<p class="big">1%<span style="color:var(--signal)">.</span></p>
+<h2>成為願意行動的關鍵 1%<span class="dotc"></span></h2>
+<p class="lead">資訊和 AI 隨手可得 每天都能學到新方法<br>真正讓生活改變的 是願意把學到的東西拿去做</p>
+<p>從想做 到真的去做 這一步就是關鍵 1% 做了 一定會錯 一定會失敗 也一定會成長 這些經驗 才是整個過程裡最值錢的東西 累積到最後 你會變成那個可以帶別人往前走的人</p>
+<div class="chain">
+<div><b>行動<span class="dot"></span></b><span>先開始 再調整</span></div>
+<div><b>犯錯<span class="dot"></span></b><span>知道哪裡不行</span></div>
+<div><b>經驗<span class="dot"></span></b><span>知道怎麼會行</span></div>
+<div><b>領導力<span class="dot"></span></b><span>帶著別人一起做</span></div>
+</div>
+</div></section>
+
+<section class="cream" id="how"><div class="wrap">
+<p class="eyebrow">Start Here</p>
+<h2>不知道從哪裡開始<br>就從 21 天體態挑戰開始<span class="dotc"></span></h2>
+<div class="why">
+<div>
+<p class="lead">很多人不是不想改變 是沒有方向 所以連期限都定不出來</p>
+<p>體態是最有感覺的 胖的 瘦的 壯的 卡在低谷的 在任何階段的人 都可以從這裡開始</p>
+<p>人在最難的時候 最需要的其實是好好吃飯 好好睡覺 這跟體態管理本來就是同一件事 身體先穩下來 腦袋才想得清楚</p>
+<p>21 天 身體先有感覺 接著是心 再來是靈</p>
+<a class="go" href="https://www.skool.com/elite-cirle-2475/about">從 21 天開始 ↗</a>
+</div>
+<ol class="flow">
+<li class="now"><b>身 體態<span class="dot"></span><span class="badge">從這裡開始</span></b><span>好好吃 好好睡 21 天 身體最先有感覺</span></li>
+<li><b>心 心態<span class="dot"></span></b><span>身體穩了 專注和執行力跟著回來</span></li>
+<li><b>靈 方向<span class="dot"></span></b><span>腦袋清楚了 開始知道自己要的是什麼</span></li>
+</ol>
+</div>
+<p class="eyebrow" style="margin-top:72px">每一次挑戰 都是這六步</p>
+<div class="steps steps6">
+<div class="step"><small>01</small><h3>設定目標<span class="dot"></span></h3><p>一個具體的目標 不是「想變好」 是「我要做到什麼」</p></div>
+<div class="step"><small>02</small><h3>給自己期限<span class="dot"></span></h3><p>第一次就用 21 天 公開在社群裡 讓大家看見你的承諾</p></div>
+<div class="step"><small>03</small><h3>每天行動<span class="dot"></span></h3><p>不求完美 每天都往前一步</p></div>
+<div class="step"><small>04</small><h3>記錄過程<span class="dot"></span></h3><p>做了什麼 卡在哪裡 都留下來</p></div>
+<div class="step"><small>05</small><h3>調整方法<span class="dot"></span></h3><p>看結果改做法 卡住就回社群一起想辦法</p></div>
+<div class="step"><small>06</small><h3>分享經驗<span class="dot"></span></h3><p>你的真實經驗 會變成下一個人的起點</p></div>
+</div>
+</div></section>
+
+<section class="deep" id="challenges"><div class="wrap">
+<p class="eyebrow">Choose Your Challenge</p>
+<h2>身 心 靈 還有口袋的深度<span class="dotc"></span></h2>
+<p class="lead">先從身體開始 再一個一個往外延伸</p>
+<ul class="pillars">
+<li><b>BODY</b><p><strong>體態管理<span class="badge">從這裡開始</span></strong>飲食 睡眠 運動 身體是一切的本錢</p></li>
+<li><b>MIND</b><p><strong>心態與習慣</strong>閱讀 專注 執行力 先把自己的腦袋整理好</p></li>
+<li><b>CREATOR</b><p><strong>個人品牌</strong>表達 創作 影響力 用手機記錄生活 讓別人看見你</p></li>
+<li><b>BUSINESS</b><p><strong>經營自己的事業</strong>服務 溝通 經營 賺錢的過程 就是建立領導力的過程</p></li>
+<li><b>LIFESTYLE</b><p><strong>生活主導權</strong>跑步 單車 戶外 把想做的事 變成真的做過的事</p></li>
+</ul>
+</div></section>
+
+<section class="join"><div class="wrap">
+<p class="eyebrow">Join The 1%</p>
+<h2>一個人撐很難<br>一群人一起做 就簡單多了<span class="dotc"></span></h2>
+<p class="lead">免費加入社群 從 21 天體態挑戰開始 我也在裡面 跟你一起挑戰</p>
+<a class="go" href="https://www.skool.com/elite-cirle-2475/about">加入唯獨精英社群 ↗</a>
+<p class="note">我是賀寶芙獨立直銷商 社群裡也會分享我長期使用的營養產品與事業機會 透過我購買產品 我可能獲得報酬 參不參與完全由你決定 免費加入不需要購買任何產品</p>
+</div></section>
+
+<section class="cream"><div class="wrap">
+<h2>加入前你可能想問<span class="dotc"></span></h2>
+<details><summary>我只想改善自己的生活 也可以加入嗎</summary><p>可以 這裡就是為了這樣的人存在 從你最想改變的一件事開始</p></details>
+<details><summary>一定要買產品嗎</summary><p>不用 免費加入就能參加挑戰 用你自己習慣的方式也可以 產品與其他方案 社群裡都有說明 有興趣再了解</p></details>
+<details><summary>沒有經驗 會不會跟不上</summary><p>不會 第一個挑戰從體態開始 好好吃飯 好好睡覺 誰都做得到 你只要比昨天的自己多做一點</p></details>
+</div></section>
+
+<footer><div class="wrap">
+<a class="home" href="#top"><img src="./assets/wdc-round-cream.png" alt="WDC" width="450" height="195"><span>WeDo Challenges</span></a>
+<div><p class="tag3"><span>LOOK STUNNING</span><span>FEEL AMAZING</span><span>BUILD WEALTH</span></p><small>Challenge Yourself. Become Unstoppable.</small></div>
+</div></footer>
+
+<script>
+(function(){
+var SEL='h1,h2,h3,p,.loop li,.pillars strong';
+function lines(el){
+  var items=[],w=document.createTreeWalker(el,NodeFilter.SHOW_TEXT),n,r=document.createRange();
+  while(n=w.nextNode()){var t=n.textContent;for(var i=0;i<t.length;i++){if(/\s/.test(t[i]))continue;r.setStart(n,i);r.setEnd(n,i+1);var b=r.getBoundingClientRect();if(b.width)items.push(Math.round(b.top))}}
+  el.querySelectorAll('.dot,.dotc').forEach(function(s){var b=s.getBoundingClientRect();if(b.width)items.push(Math.round(b.top))});
+  if(!items.length)return null;
+  var tol=parseFloat(getComputedStyle(el).fontSize)*0.6,last=Math.max.apply(null,items),first=Math.min.apply(null,items);
+  if(last-first<tol)return null;
+  return items.filter(function(t){return last-t<tol}).length;
+}
+function fix(){
+  document.querySelectorAll(SEL).forEach(function(el){
+    el.style.fontSize='';
+    var c=lines(el);if(c===null||c>2)return;
+    var base=parseFloat(getComputedStyle(el).fontSize),fs=base;
+    while(c!==null&&c<=2&&fs>base*0.86){fs-=0.5;el.style.fontSize=fs+'px';c=lines(el)}
+    if(c!==null&&c<=2)el.style.fontSize='';
+  });
+}
+var t;function later(){clearTimeout(t);t=setTimeout(fix,120)}
+window.addEventListener('load',fix);window.addEventListener('resize',later);
+if(document.fonts)document.fonts.ready.then(fix);
+})();
+</script>
+</body>
+</html>
