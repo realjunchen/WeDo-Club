@@ -169,6 +169,7 @@ h1,h2,h3,p,li{text-wrap:pretty}
 .live li{padding:10px 0;border-top:1px solid var(--line);font-size:16px}
 .live li b{color:var(--signal);margin-right:8px}
 @media(max-width:860px){.live{grid-template-columns:1fr;gap:28px}.live video{max-width:240px}}
+@media(max-width:380px){.steps6{grid-template-columns:1fr}}
 </style>
 </head>
 <body>
@@ -335,31 +336,6 @@ h1,h2,h3,p,li{text-wrap:pretty}
 <div><p class="tag3"><span>LOOK STUNNING</span><span>FEEL AMAZING</span><span>BUILD WEALTH</span></p><small>Challenge Yourself. Become Unstoppable.</small></div>
 </div></footer>
 
-<script>
-(function(){
-var SEL='h1,h2,h3,p,.loop li,.pillars strong';
-function lines(el){
-  var items=[],w=document.createTreeWalker(el,NodeFilter.SHOW_TEXT),n,r=document.createRange();
-  while(n=w.nextNode()){var t=n.textContent;for(var i=0;i<t.length;i++){if(/\s/.test(t[i]))continue;r.setStart(n,i);r.setEnd(n,i+1);var b=r.getBoundingClientRect();if(b.width)items.push(Math.round(b.top))}}
-  el.querySelectorAll('.dot,.dotc').forEach(function(s){var b=s.getBoundingClientRect();if(b.width)items.push(Math.round(b.top))});
-  if(!items.length)return null;
-  var tol=parseFloat(getComputedStyle(el).fontSize)*0.6,last=Math.max.apply(null,items),first=Math.min.apply(null,items);
-  if(last-first<tol)return null;
-  return items.filter(function(t){return last-t<tol}).length;
-}
-function fix(){
-  document.querySelectorAll(SEL).forEach(function(el){
-    el.style.fontSize='';
-    var c=lines(el);if(c===null||c>2)return;
-    var base=parseFloat(getComputedStyle(el).fontSize),fs=base;
-    while(c!==null&&c<=2&&fs>base*0.86){fs-=0.5;el.style.fontSize=fs+'px';c=lines(el)}
-    if(c!==null&&c<=2)el.style.fontSize='';
-  });
-}
-var t;function later(){clearTimeout(t);t=setTimeout(fix,120)}
-window.addEventListener('load',fix);window.addEventListener('resize',later);
-if(document.fonts)document.fonts.ready.then(fix);
-})();
-</script>
+<script src="./assets/fit.js"></script>
 </body>
 </html>
