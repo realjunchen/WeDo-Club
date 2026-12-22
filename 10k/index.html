@@ -179,10 +179,10 @@ section{padding:64px 0}.hero{padding:60px 0}
 <p class="lead" style="margin-top:24px">開一個帳號 每天拍 4 到 7 秒的生活碎片<br>重點是 你真的開始</p>
 <p class="muted" style="margin-top:28px;margin-bottom:0">我跟你同一天出發 我的挑戰是健身帳號 90 天 3,979 → 10,000</p>
 <div class="tracker" aria-label="挑戰進度">
-<div class="row"><span>Jun 的挑戰 現在</span><span class="day" id="day">Day 0 / 90</span></div>
-<div class="now" id="now">4,050</div>
-<div class="bar"><i id="fill"></i></div>
-<div class="row"><span id="startTxt">起點 3,979</span><span>目標 10,000</span></div>
+<div class="row"><span>Jun 的挑戰 現在</span><span class="day" data-p="day">Day 0 / 90</span></div>
+<div class="now" data-p="now">4,050</div>
+<div class="bar"><i data-p="fill"></i></div>
+<div class="row"><span data-p="start">起點 3,979</span><span data-p="goal">目標 10,000</span></div>
 </div>
 <a class="go" href="#join">免費加入 一起挑戰 ↓</a>
 </div></header>
@@ -316,22 +316,7 @@ section{padding:64px 0}.hero{padding:60px 0}
 <small>Challenge Yourself. Become Unstoppable.</small>
 </div></footer>
 
-<script>
-/* ===== 每週更新這裡 ===== */
-var START_DATE='2026-12-20';  // 挑戰第一天
-var START=3979;               // 起點追蹤數
-var NOW=4050;                 // 目前追蹤數
-var GOAL=10000;
-/* ======================== */
-(function(){
-  var f=function(n){return n.toLocaleString('en-US')};
-  var d=Math.floor((Date.now()-new Date(START_DATE+'T00:00:00+08:00'))/864e5)+1;
-  document.getElementById('day').textContent=d<1?'即將開始':'Day '+Math.min(90,d)+' / 90';
-  document.getElementById('now').textContent=f(NOW);
-  document.getElementById('startTxt').textContent='起點 '+f(START);
-  document.getElementById('fill').style.width=Math.max(0,Math.min(1,(NOW-START)/(GOAL-START)))*100+'%';
-})();
-</script>
+<script src="../assets/progress.js"></script>
 <script src="../assets/fit.js"></script>
 </body>
 </html>

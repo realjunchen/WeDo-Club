@@ -170,12 +170,18 @@ h1,h2,h3,p,li{text-wrap:pretty}
 .live li b{color:var(--signal);margin-right:8px}
 @media(max-width:860px){.live{grid-template-columns:1fr;gap:28px}.live video{max-width:240px}}
 @media(max-width:380px){.steps6{grid-template-columns:1fr}}
-.nowcard{display:grid;gap:6px;text-decoration:none;background:var(--card);border-radius:18px;padding:24px 26px;margin:0 0 72px;box-shadow:inset 0 0 0 1px var(--line);transition:transform .15s}
-.nowcard:hover{transform:translateY(-2px)}
+.nowcard{display:grid;gap:6px;background:var(--card);border-radius:18px;padding:24px 26px;margin:0 0 72px;box-shadow:inset 0 0 0 1px var(--line);transition:transform .15s}
+
 .nowcard .tag{justify-self:start;font-family:Archivo,sans-serif;font-weight:800;font-size:12px;letter-spacing:.12em;color:var(--forest);background:var(--signal);border-radius:999px;padding:3px 12px}
 .nowcard b{font-size:clamp(22px,3vw,28px);margin-top:6px}
 .nowcard .sub{color:var(--muted);font-size:15px}
-.nowcard .more{color:var(--signal);font-weight:700;font-size:15px;margin-top:4px}
+.nowcard .mini{background:#063b1d;border-radius:14px;padding:16px 18px;margin:12px 0 10px}
+.nowcard .mini .row{display:flex;justify-content:space-between;gap:12px;font-size:13px;color:var(--muted)}
+.nowcard .mini .day{font-family:Archivo,sans-serif;font-weight:800;color:var(--signal)}
+.nowcard .mini .num{font-family:Archivo,sans-serif;font-weight:800;font-size:34px;line-height:1.1;margin:4px 0}
+.nowcard .mini .bar{height:10px;border-radius:999px;background:#01280f;margin:10px 0 8px;overflow:hidden}
+.nowcard .mini .bar i{display:block;height:100%;min-width:10px;background:var(--signal);border-radius:999px}
+.nowcard .go{justify-self:start;margin-top:6px}
 @media(prefers-reduced-motion:reduce){.nowcard{transition:none}}
 .top1{font-family:Archivo,sans-serif;font-style:italic;font-weight:800;font-size:clamp(15px,2vw,19px);letter-spacing:.08em;text-transform:uppercase;color:var(--signal);margin:-28px 0 34px}
 </style>
@@ -198,12 +204,18 @@ h1,h2,h3,p,li{text-wrap:pretty}
 </div></header>
 
 <section id="now" style="padding:0"><div class="wrap">
-<a class="nowcard" href="./10k/">
+<div class="nowcard">
 <span class="tag">NOW · 進行中的挑戰</span>
 <b>0 → 1,000<span class="dot"></span> 追蹤挑戰 免費參加</b>
-<span class="sub">選一個天數 每天拍 4 到 7 秒 跟我同一天出發</span>
-<span class="more">看挑戰內容 →</span>
-</a>
+<span class="sub">數字只是給自己一個心理準備<br>開始行動 你才會真正看到結果</span>
+<div class="mini" aria-label="Jun 的挑戰進度">
+<div class="row"><span>我的進度 健身帳號</span><span class="day" data-p="day">Day 0 / 90</span></div>
+<div class="num" data-p="now">4,050</div>
+<div class="bar"><i data-p="fill"></i></div>
+<div class="row"><span data-p="start">起點 3,979</span><span data-p="goal">目標 10,000</span></div>
+</div>
+<a class="go" href="./10k/">歡迎加入 跟我一起挑戰 →</a>
+</div>
 </div></section>
 
 <section class="cream"><div class="wrap trap">
@@ -337,6 +349,7 @@ h1,h2,h3,p,li{text-wrap:pretty}
 <div><p class="tag3"><span>LOOK STUNNING</span><span>FEEL AMAZING</span><span>BUILD WEALTH</span></p><small>Challenge Yourself. Become Unstoppable.</small></div>
 </div></footer>
 
+<script src="./assets/progress.js"></script>
 <script src="./assets/fit.js"></script>
 </body>
 </html>
