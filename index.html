@@ -161,13 +161,21 @@ h1,h2,h3,p,li{text-wrap:pretty}
 .fit .yes li::before{content:"● ";color:var(--signal);font-size:12px}
 .fit .no li{color:var(--muted)}.fit .no li::before{content:"○ ";font-size:12px}
 @media(max-width:860px){.model,.fit{grid-template-columns:1fr}}
+.live{display:grid;grid-template-columns:240px 1fr;gap:44px;align-items:center}
+.live video{width:100%;aspect-ratio:9/16;border-radius:16px;background:#000;display:block}
+.live .tag{display:inline-block;font-family:Archivo,sans-serif;font-weight:800;font-size:12px;letter-spacing:.12em;color:var(--forest);background:var(--signal);border-radius:999px;padding:3px 12px;margin-bottom:16px}
+.live .num{font-family:Archivo,"Noto Sans TC",sans-serif;font-weight:800;font-size:clamp(44px,7vw,76px);line-height:1;margin:0 0 14px}
+.live ul{list-style:none;margin:18px 0 26px;padding:0}
+.live li{padding:10px 0;border-top:1px solid var(--line);font-size:16px}
+.live li b{color:var(--signal);margin-right:8px}
+@media(max-width:860px){.live{grid-template-columns:1fr;gap:28px}.live video{max-width:240px}}
 </style>
 </head>
 <body>
 
 <div class="top"><div class="wrap">
 <a class="home" href="#top"><img src="./assets/wdc-round-cream.png" alt="WDC" width="450" height="195"><span>WeDo Challenges</span></a>
-<nav class="links"><a href="#story">Jun 的故事</a><a href="#how">怎麼挑戰</a><a href="#challenges">挑戰主題</a><a href="#business">經營事業</a><a class="go" href="https://www.skool.com/elite-cirle-2475/about">加入挑戰</a></nav>
+<nav class="links"><a href="#now">進行中挑戰</a><a href="#story">Jun 的故事</a><a href="#how">怎麼挑戰</a><a href="#challenges">挑戰主題</a><a href="#business">經營事業</a><a class="go" href="https://www.skool.com/elite-cirle-2475/about">加入挑戰</a></nav>
 </div></div>
 
 <header class="hero" id="top"><div class="wrap">
@@ -178,6 +186,23 @@ h1,h2,h3,p,li{text-wrap:pretty}
 <p class="lead">從好好吃飯 好好睡覺開始 讓自己回到最佳狀態</p>
 <a class="go" href="https://www.skool.com/elite-cirle-2475/about">加入唯獨精英社群 ↗</a>
 </div></header>
+
+<section class="deep" id="now"><div class="wrap live">
+<video src="./10k/challenge-90days.mp4" poster="./10k/challenge-90days-poster.jpg" controls playsinline preload="none"></video>
+<div>
+<span class="tag">NOW · 進行中的挑戰</span>
+<p class="num">0 → 1,000<span class="dot"></span></p>
+<h2 style="margin-bottom:12px">追蹤挑戰 免費參加<span class="dotc"></span></h2>
+<p class="lead">開一個帳號 每天拍 4 到 7 秒的生活碎片 跟我同一天出發</p>
+<ul>
+<li><b>01</b>選一個天數 30 60 或 90 天</li>
+<li><b>02</b>免費加入唯獨精英挑戰社群 照公告開始</li>
+<li><b>03</b>每週回社群報到 一起看進度</li>
+</ul>
+<a class="go" href="./10k/">看挑戰內容 →</a>
+<p style="margin-top:18px;font-size:14px;color:var(--muted)">我的挑戰 健身帳號 90 天 3,993 → 10,000</p>
+</div>
+</div></section>
 
 <section class="cream"><div class="wrap trap">
 <div>
