@@ -25,6 +25,6 @@
     });
   }
   var t;function later(){clearTimeout(t);t=setTimeout(fix,150)}
-  window.addEventListener('load',fix);window.addEventListener('resize',later);
+  window.addEventListener('load',function(){fix();setTimeout(fix,600);setTimeout(fix,2000)});window.addEventListener('resize',later);
   if(document.fonts&&document.fonts.ready)document.fonts.ready.then(fix);
 })();
