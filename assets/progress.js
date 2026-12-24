@@ -2,7 +2,7 @@
 var WDC_PROGRESS={
   startDate:'2026-12-20',  // 挑戰第一天
   start:3979,              // 起點追蹤數
-  now:4050,                // 目前追蹤數
+  now:4097,                // 目前追蹤數
   goal:10000,
   days:90
 };
