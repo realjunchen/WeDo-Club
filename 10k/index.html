@@ -239,6 +239,20 @@ section{padding:64px 0}.hero{padding:60px 0}
 <a class="go big" href="#path">看 0 到 3,000 怎麼走 ↓</a><button class="d-redo" type="button" id="redo">回去修改夢想板</button></div>
 </div></section>
 
+<!-- 2027 Master Plan -->
+<style>.mp video{display:block;width:100%;height:auto;background:#030917;border:1px solid rgba(160,198,255,.34);border-radius:22px}.mp .mpv{position:relative;margin:26px auto 0;max-width:340px}.mp .mpw{display:none}.mp .mpb{position:absolute;right:12px;bottom:12px;width:48px;height:48px;border-radius:50%;border:0;background:rgba(3,9,23,.72);color:#fff;font-size:17px;line-height:1;cursor:pointer;display:grid;place-items:center}.mp .mpn{font-size:14px;opacity:.8;margin:10px 0 0;text-align:center}.mp .btn{margin-top:20px}.mp .mpd{display:inline-block;width:.24em;height:.24em;border-radius:50%;background:#FFD200;margin-left:.12em}@media(min-width:900px){.mp .mpv{max-width:960px}.mp .mpw{display:block}.mp .mpp{display:none}}</style>
+<section class="mp" id="masterplan" aria-labelledby="mp-title"><div class="wrap">
+<p class="eyebrow">2027 Master Plan</p>
+<h2 id="mp-title">看見整年<br>每天往前一步<span class="dotc"></span></h2>
+<p class="lead">加入挑戰 你會有一份自己的 2027 Master Plan 放在手機主畫面 每天說一句今天做了什麼 它就幫你記好</p>
+<div class="mpv"><video class="mpp" src="plan-phone.mp4" poster="plan-phone.jpg" width="720" height="1280" muted loop playsinline preload="none" aria-label="手機版示範 說一句今天做了什麼 進度圈就往前"></video><video class="mpw" src="plan-wide.mp4" poster="plan-wide.jpg" width="1280" height="800" muted loop playsinline preload="none" aria-label="電腦版示範 說一句今天做了什麼 進度圈就往前"></video><button class="mpb" type="button" aria-label="播放">▶</button></div>
+<p class="mpn">畫面裡是示範內容</p>
+<a class="go big" href="#join">免費加入 一起挑戰 ↓</a>
+</div></section>
+<script>{const s=document.getElementById('masterplan'),b=s.querySelector('.mpb'),vs=[...s.querySelectorAll('video')],cur=()=>vs.find(v=>getComputedStyle(v).display!='none');let off=matchMedia('(prefers-reduced-motion: reduce)').matches;
+const ui=()=>{const p=cur().paused;b.textContent=p?'▶':'❚❚';b.setAttribute('aria-label',p?'播放':'暫停')};vs.forEach(v=>{v.muted=true;v.onplay=v.onpause=ui});b.onclick=()=>{const v=cur();off=!v.paused;v.paused?v.play().catch(()=>{}):v.pause()};
+new IntersectionObserver(e=>{const v=cur();vs.forEach(x=>x!=v&&x.pause());e[0].isIntersecting?off||v.play().catch(()=>{}):v.pause()},{threshold:.25}).observe(s.querySelector('.mpv'));ui()}</script>
+
 <!-- 0 到 3,000 -->
 <section class="cream" id="path"><div class="wrap narrow">
 <p class="eyebrow">0 → 3,000</p>
