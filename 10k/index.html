@@ -177,6 +177,10 @@ section{padding:64px 0}.hero{padding:60px 0}
 @media(max-width:820px){.d-frame{width:calc(100% + 13.6364%);margin-left:-6.8182%}}
 </style>
 <style>.home .mp{height:42px;padding:4px 0 4px 12px;border-left:1px solid rgba(250,245,233,.4);box-sizing:border-box}@media(max-width:820px){.home{gap:10px}.home .mp{height:36px;padding:1px 0 1px 10px}}</style>
+<style>.vb{display:grid;gap:16px;margin:18px auto 0;max-width:720px}.vb img{display:block;width:100%;height:auto;border-radius:16px}.vb ol{list-style:none;margin:0;padding:0;border-top:1px solid var(--line)}.vb li{display:grid;grid-template-columns:72px 1fr;align-items:baseline;padding:11px 0;border-bottom:1px solid var(--line);font-size:17px;line-height:1.5;margin:0}.vb li b{color:var(--signal);font-size:15px;font-weight:700}.vb .go.big{margin:18px 0 0}.dream h2 .np{display:inline-block}
+.ai27{max-width:720px;margin:14px auto 0;padding:0;border:1px solid var(--line);border-radius:16px;background:rgba(255,255,255,.05)}.ai27 summary{list-style:none;cursor:pointer;display:flex;align-items:center;gap:12px;padding:16px 18px;margin:0}.ai27 summary::-webkit-details-marker{display:none}.ai27 summary::before{content:none}.ai27 summary>span{flex:1;min-width:0}.dream .ai27{border:1px solid var(--line);color:var(--cream)}.dream .ai27 summary b,.dream .ai27 .in p{color:var(--cream)}.ai27 summary b{display:block;font-size:17px;line-height:1.5}.ai27 summary em{display:block;font-style:normal;font-weight:400;font-size:14px;line-height:1.6;color:var(--muted)}.ai27 summary::after{content:"+";flex:none;font-size:26px;line-height:1;font-weight:400;color:var(--signal)}.ai27[open] summary::after{content:"−"}
+.ai27 .in{padding:0 18px 18px}.ai27 button{width:100%;border:0;font-family:inherit;cursor:pointer;margin:0}.ai27 .in p{font-size:14px;line-height:1.7;margin:12px 0 0}.ai27 pre{white-space:pre-wrap;overflow-wrap:anywhere;margin:14px 0 0;padding:16px;max-height:300px;overflow:auto;border-radius:10px;background:rgba(0,0,0,.28);font-family:inherit;font-size:15px;line-height:1.75;user-select:text;-webkit-user-select:text}
+@media(min-width:760px){.vb{grid-template-columns:1fr 1fr;align-items:center;gap:32px;max-width:none}.ai27{max-width:none}}</style>
 </head>
 <body>
 
@@ -231,29 +235,54 @@ section{padding:64px 0}.hero{padding:60px 0}
 
 <!-- 2027 夢想板 -->
 <section class="dream" id="dream"><div class="wrap">
-<p class="eyebrow">Set Your Goal</p>
-<h2 id="dream-title" tabindex="-1">先設定你的 2027<span class="dotc"></span></h2>
-<div class="d-ask" id="ask"><p class="lead">挑戰的第一步 是知道自己要什麼</p>
-<p>放上你想過的生活 寫下今年要做到的一件事 再排進每個禮拜 約 5 分鐘 做完可以下載完整 18 頁計畫</p>
-<iframe class="d-frame" id="dreamf" src="../2027/index.html?v=1#in" title="做我的 2027 夢想板" scrolling="no" loading="lazy"></iframe></div>
-<div class="d-mine" id="mine" hidden><img id="mi" alt="我的 2027 夢想板"><div><small>你說 2027 要做到</small><strong id="mg"></strong></div><div><small id="mw"></small><strong id="ma"></strong></div><div><b id="mh"></b><p id="mp"></p></div>
-<a class="go big" href="#path">看 0 到 3,000 怎麼走 ↓</a><button class="d-redo" type="button" id="redo">回去修改夢想板</button></div>
-</div></section>
+<p class="eyebrow">2027 Vision Board</p>
+<h2 id="dream-title"><span class="np">不知道要發什麼</span> <span class="np">你的 2027 就是內容<span class="dotc"></span></span></h2>
+<p class="lead">把想過的生活做成一張夢想板<br>每天走一步 拍下來就能發</p>
+<div class="vb"><img src="../2027/board-top.jpg" width="810" height="550" loading="lazy" alt="夢想板 健康的體態 海邊的家 旅行"><div><ol><li><b>我想要</b><span>更有精神的身體</span></li><li><b>今天做</b><span>下班走 20 分鐘</span></li><li><b>拍下來</b><span>7 秒 就是今天的內容</span></li></ol><a class="go big" href="../2027/2027-wedo-master-plan.pdf" target="_blank" rel="noopener">免費下載夢想板 PDF</a></div></div>
+<details class="ai27" id="ai27"><summary><span><b>Action Plan 完整指令</b><em>貼到你的 AI 幫你做出來</em></span></summary><div class="in"><button class="go big" type="button" id="cp27">複製指令</button><p>ChatGPT Claude Gemini 都可以用</p><pre id="tx27" tabindex="0">請陪我做一份 2027 Vision Board 和 Action Plan。全程用繁體中文，像朋友聊天一樣，簡單直接。
 
-<!-- 2027 Master Plan -->
-<style>.mp video{display:block;width:100%;height:auto;background:#030917;border:1px solid rgba(160,198,255,.34);border-radius:22px}.mp .mpv{position:relative;margin:26px auto 0;max-width:340px}.mp .mpw{display:none}.mp .mpb{position:absolute;right:12px;bottom:12px;width:48px;height:48px;border-radius:50%;border:0;background:rgba(3,9,23,.72);color:#fff;font-size:17px;line-height:1;cursor:pointer;display:grid;place-items:center}.mp .mpn{font-size:14px;opacity:.8;margin:10px 0 0;text-align:center}.mp .btn{margin-top:20px}.mp .mpd{display:inline-block;width:.24em;height:.24em;border-radius:50%;background:#FFD200;margin-left:.12em}@media(min-width:900px){.mp .mpv{max-width:960px}.mp .mpw{display:block}.mp .mpp{display:none}}</style>
-<section class="mp" id="masterplan" aria-labelledby="mp-title"><div class="wrap">
-<p class="eyebrow">2027 Master Plan</p>
-<h2 id="mp-title">看見整年<br>每天往前一步<span class="dotc"></span></h2>
-<p class="lead">加入挑戰 你會有一份自己的 2027 Master Plan 放在手機主畫面 每天說一句今天做了什麼 它就幫你記好</p>
-<div class="mpv"><video class="mpp" src="plan-phone.mp4" poster="plan-phone.jpg" width="720" height="1280" muted loop playsinline preload="none" aria-label="手機版示範 說一句今天做了什麼 進度圈就往前"></video><video class="mpw" src="plan-wide.mp4" poster="plan-wide.jpg" width="1280" height="800" muted loop playsinline preload="none" aria-label="電腦版示範 說一句今天做了什麼 進度圈就往前"></video><button class="mpb" type="button" aria-label="播放">▶</button></div>
-<p class="mpn">畫面裡是示範內容</p>
-<a class="go big" href="#join">免費加入 一起挑戰 ↓</a>
-</div></section>
-<script>{const s=document.getElementById('masterplan'),b=s.querySelector('.mpb'),vs=[...s.querySelectorAll('video')],cur=()=>vs.find(v=>getComputedStyle(v).display!='none');let off=matchMedia('(prefers-reduced-motion: reduce)').matches;
-const ui=()=>{const p=cur().paused;b.textContent=p?'▶':'❚❚';b.setAttribute('aria-label',p?'播放':'暫停')};vs.forEach(v=>{v.muted=true;v.onplay=v.onpause=ui});b.onclick=()=>{const v=cur();off=!v.paused;v.paused?v.play().catch(()=>{}):v.pause()};
-new IntersectionObserver(e=>{const v=cur();vs.forEach(x=>x!=v&&x.pause());e[0].isIntersecting?off||v.play().catch(()=>{}):v.pause()},{threshold:.25}).observe(s.querySelector('.mpv'));ui()}</script>
+一次只問我一題，等我回答再問下一題。我說得很模糊，就請我講出畫面：在哪裡、跟誰、在做什麼。我想不到，就給我兩三個例子選。
 
+【先看見】
+1. 2027 年底，你理想的一天怎麼過？從起床講到睡前。
+2. 你想去哪裡、住在哪裡、身邊有誰？
+3. 有什麼是你受夠了，明年不想再過的？
+
+【五個面向，每個問我想變成什麼樣子】
+4. 身體：你想用什麼樣的身體過生活？
+5. 事業：你想做出什麼，幫到誰？
+6. 學習：你想學會什麼？
+7. 財務：你想賺到多少？這筆錢會讓你多哪些選擇？
+8. 關係與自己：你想把時間留給誰？
+
+【再選一個】
+9. 這五個裡面，哪一個先變好，其他的也會跟著變好？
+10. 每個禮拜哪幾天、幾點你真的有空？很忙的那天，最少可以做哪一小步？
+
+問完之後，幫我做出這五張：
+
+一、我的夢想板
+用我自己的話，寫一段「2027 年底的一天」，再列出 9 個畫面，讓我去找照片貼上。可以生成圖片的話，問我要不要直接做成一張拼貼。
+
+二、五個面向
+用表格：現在的樣子、年底的樣子、每週做的一件小事。
+
+三、全年路線
+用表格分四季，把我選的那一個面向，拆成每一季要完成什麼。其他四個只留一個小習慣，不要排太滿。
+
+四、這一週的行動
+用表格排週一到週日：幾點、在哪裡、做什麼、做到了沒。只排我有空的時間。
+
+五、我的內容
+從夢想板和這一週的行動裡，挑 7 個我真的會做的畫面。每個寫：拍什麼（4–7 秒）、畫面上放哪一句話。用我平常講話的方式寫。
+
+做完問我：「這是你想要的生活嗎？這週做得到嗎？」我說要改就改。
+
+之後我會每天回來告訴你今天做了什麼，請幫我更新這一週的表格，再告訴我明天的一小步，還有今天可以發哪一支。漏掉一天也不用唸我，告訴我從哪裡接回來就好。
+
+現在開始，問我第一題。</pre></div></details><script>{const b=document.getElementById('cp27'),t=document.getElementById('tx27');let k;b.onclick=async()=>{let ok=true;try{await navigator.clipboard.writeText(t.textContent)}catch(e){const a=document.createElement('textarea');a.value=t.textContent;a.readOnly=true;a.style.cssText='position:fixed;top:0;opacity:0;font-size:16px';document.body.append(a);a.select();a.setSelectionRange(0,99999);try{ok=document.execCommand('copy')}catch(_){ok=false}a.remove()}
+if(!ok)getSelection().selectAllChildren(t);b.textContent=ok?'複製好了 貼到你的 AI':'已經選好 長按複製';clearTimeout(k);k=setTimeout(()=>b.textContent='複製指令',4000)}}</script>
+</div></section>
 <!-- 0 到 3,000 -->
 <section class="cream" id="path"><div class="wrap narrow">
 <p class="eyebrow">0 → 3,000</p>
@@ -374,6 +403,6 @@ new IntersectionObserver(e=>{const v=cur();vs.forEach(x=>x!=v&&x.pause());e[0].i
 
 <script src="../assets/progress.js?v=2"></script>
 <script src="../assets/fit.js?v=2"></script>
-<script src="../assets/dream.js?v=1"></script>
+
 </body>
 </html>
